@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página no encontrada · Manual de Rehabilitación</title>
+<script>
+(function(){
+  var base = "/manual-rehabilitacion-unal/";
+  var paths = ["01-funciones-estructuras","01-funciones-estructuras/anatomia","02-actividades","03-epidemiologia","04-dolor","05-lumbalgia","06-msk-cuadros","07-electrodiagnostico","07-electrodiagnostico/emg-sintetico","08-discapacidad-neurologica","09-tratamientos","09-tratamientos/prescripcion","10-adulto-mayor","11-inmovilizacion","12-ayudas-y-ortesis","13-habilitacion-infantil","13-habilitacion-infantil/hitos-cdc","13-habilitacion-infantil/pedi","13-habilitacion-infantil/rnpt","14-habilitacion-infantil-2","14-habilitacion-infantil-2/gmfcs","14-habilitacion-infantil-2/hine","anexo-a-sppb","anexo-b-lawton","anexo-c-fuerza-muscular","anexo-d-escalas-especificas","anexo-e-wgss","anexo-f-barthel","anexo-g-whodas","anexo-h-prevencion-caidas","anexo-i-glosario","anexo-j-isncsci","anexo-k-carta-bolsillo","anexo-l-minicog","examen-final"];
+  var p = decodeURIComponent(location.pathname);
+  if (p.indexOf(base) !== 0) return;
+  var r = p.slice(base.length).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")
+           .replace(/index\.html?$/,"").replace(/[\s_]+/g,"-").replace(/^\/+|\/+$/g,"");
+  if (!r) return;
+  function slug(s){ return s.replace(/^anexo-[a-z]-/,"").replace(/^[0-9]+-/,"").replace(/^[a-z]-/,""); }
+  function key(path){ return path.split("/").map(slug).join("/"); }
+  var want = key(r), last = slug(r.split("/").pop()), first = slug(r.split("/")[0]);
+  var dest = null, i;
+  for (i=0;i<paths.length && !dest;i++) if (key(paths[i])===want) dest = paths[i];
+  for (i=0;i<paths.length && !dest;i++) { var s=paths[i].split("/"); if (s.length>1 && slug(s[s.length-1])===last) dest = paths[i]; }
+  for (i=0;i<paths.length && !dest;i++) if (paths[i].indexOf("/")<0 && slug(paths[i])===last) dest = paths[i];
+  for (i=0;i<paths.length && !dest;i++) if (paths[i].indexOf("/")<0 && slug(paths[i])===first) dest = paths[i];
+  if (dest && dest !== r) location.replace(base + dest + "/" + location.search + location.hash);
+})();
+</script>
+<style>body{font-family:system-ui,sans-serif;max-width:32rem;margin:3rem auto;padding:0 1rem;line-height:1.5}</style>
+</head><body>
+<h1>Página no encontrada</h1>
+<p>Los capítulos del manual cambiaron de número. Entre al índice para encontrar la aplicación:</p>
+<p><a href="/manual-rehabilitacion-unal/">Material interactivo del Manual de Rehabilitación</a></p>
+</body></html>
