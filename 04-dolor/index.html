@@ -1396,12 +1396,11 @@ footer a:hover { text-decoration: underline; }
       </div>
     </div>
     <div class="sss-item">
-      <span class="sss-label">Síntomas somáticos generales en últimos 6 meses (cefalea, calambres abdominales, depresión, etc.)</span>
+      <span class="sss-label">Síntomas en los últimos 6 meses (1 punto por cada uno presente, 0–3)</span>
       <div class="sss-opts">
-        <label><input type="radio" name="sss-som" value="0"> 0 ninguno</label>
-        <label><input type="radio" name="sss-som" value="1"> 1 pocos</label>
-        <label><input type="radio" name="sss-som" value="2"> 2 moderado</label>
-        <label><input type="radio" name="sss-som" value="3"> 3 mucho</label>
+        <label><input type="checkbox" name="sss-som" value="1"> Cefalea</label>
+        <label><input type="checkbox" name="sss-som" value="1"> Dolor o cólicos en el abdomen inferior</label>
+        <label><input type="checkbox" name="sss-som" value="1"> Depresión</label>
       </div>
     </div>
     <div class="sss-out">SSS: <span id="sss-puntos">0</span>/12</div>
@@ -1582,7 +1581,7 @@ function actualizarACR() {
   const fatiga = parseInt(document.querySelector('[name="sss-fatiga"]:checked')?.value || 0);
   const sueno  = parseInt(document.querySelector('[name="sss-sueno"]:checked')?.value || 0);
   const cog    = parseInt(document.querySelector('[name="sss-cog"]:checked')?.value || 0);
-  const som    = parseInt(document.querySelector('[name="sss-som"]:checked')?.value || 0);
+  const som    = document.querySelectorAll('[name="sss-som"]:checked').length;
   const sss    = fatiga + sueno + cog + som;
   document.getElementById('sss-puntos').textContent = sss;
 

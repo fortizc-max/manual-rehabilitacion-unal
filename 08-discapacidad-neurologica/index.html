@@ -716,7 +716,7 @@ footer a:hover { text-decoration: underline; }
         <tr><td><strong>Haz espinotalámico</strong></td><td>Pérdida de dolor y temperatura; dolor central</td><td>Pérdida de la <em>sensibilidad protectora</em>. Prevención de quemaduras y de úlceras por presión; manejo del dolor neuropático central.</td></tr>
         <tr><td><strong>Tallo cerebral</strong></td><td>Pares craneales, disfagia, disartria, alteración de la conciencia, inestabilidad autonómica</td><td>Territorio donde una lesión pequeña produce una discapacidad enorme. Proteger vía aérea y nutrición.</td></tr>
         <tr><td><strong>Áreas del lenguaje</strong> (hemisferio dominante)</td><td>Afasia de expresión (Broca), de comprensión (Wernicke) o mixta</td><td>Compromete la <em>comunicación</em>, <strong>no la inteligencia</strong>: hay que decírselo a la familia, que casi siempre lo confunde. Fonoaudiología temprana.</td></tr>
-        <tr><td><strong>Corteza parietal</strong> (hemisferio no dominante)</td><td>Heminegligencia, anosognosia, apraxia, alteración visuoespacial</td><td>Es el mayor <strong>predictor negativo</strong> de recuperación funcional tras un ACV, por encima de la fuerza: el paciente ignora su hemicuerpo y no reconoce el déficit. Supervisión: el riesgo de caída es alto.</td></tr>
+        <tr><td><strong>Corteza parietal</strong> (hemisferio no dominante)</td><td>Heminegligencia, anosognosia, apraxia, alteración visuoespacial</td><td>Es uno de los <strong>predictores negativos</strong> más fuertes de recuperación funcional tras un ACV: el paciente ignora su hemicuerpo y no reconoce el déficit. Supervisión: el riesgo de caída es alto.</td></tr>
         <tr><td><strong>Vía visual</strong></td><td>Hemianopsia homónima, cuadrantanopsia</td><td>Limita la marcha segura, la lectura y la conducción. Entrenamiento de barrido visual; advertir sobre la conducción.</td></tr>
         <tr><td><strong>Sistema vestibular</strong></td><td>Vértigo, nistagmo, inestabilidad</td><td>Rehabilitación vestibular: de las intervenciones más eficaces y menos indicadas.</td></tr>
         <tr><td><strong>Motoneurona inferior</strong> y nervio periférico</td><td>Debilidad flácida, atrofia, arreflexia, fasciculaciones</td><td>Sin espasticidad y con atrofia precoz. Prevenir retracciones, ortetizar el segmento débil, evitar sobrecarga del músculo denervado.</td></tr>
@@ -913,7 +913,7 @@ footer a:hover { text-decoration: underline; }
   <h3>Complicaciones específicas que el médico general debe conocer</h3>
   <div class="card amarilla">
     <h4>Vejiga e intestino neurogénicos</h4>
-    <p style="margin-bottom: 0">En lesión <em>suprasacra</em>: vejiga hiperrefléxica con disinergia → cateterismo intermitente cada 4–6 h + anticolinérgicos. En lesión <em>sacra/cauda</em>: vejiga arrefléxica con globo → cateterismo limpio intermitente. Intestino neurogénico: programa estructurado de evacuación (estimulación digital, supositorio cada 24–48 h, fibra, hidratación).</p>
+    <p style="margin-bottom: 0">En lesión <em>suprasacra</em>: vejiga hiperrefléxica (hiperactividad del detrusor, a menudo con disinergia detrusor-esfínter) → cateterismo intermitente cada 4–6 h + anticolinérgicos. En lesión <em>sacra/cauda</em>: vejiga arrefléxica con globo → cateterismo limpio intermitente. Intestino neurogénico: programa estructurado de evacuación (estimulación digital, supositorio cada 24–48 h, fibra, hidratación).</p>
   </div>
   <div class="card roja">
     <h4>Disreflexia autonómica</h4>
@@ -981,7 +981,7 @@ footer a:hover { text-decoration: underline; }
 
   <div class="card amarilla">
     <h4>El ACV «leve» es una etiqueta engañosa</h4>
-    <p style="margin-bottom: 0">La American Stroke Association define <em>minor stroke</em> como NIHSS ≤ 5. Pero <strong>cerca del 25 % de estos pacientes presenta discapacidad residual a los 3 meses</strong>. La palabra «leve» limita el optimismo pronóstico que suele transmitir al paciente y a la familia.</p>
+    <p style="margin-bottom: 0">No hay una definición única de <em>minor stroke</em>: los estudios usan umbrales del NIHSS de ≤ 3 a ≤ 5; el umbral ≤ 3 es el que mejor se asocia con un desenlace favorable y el que emplearon los ensayos de antiagregación dual (Fischer 2010; CHANCE; POINT). Además, <strong>cerca del 25 % de estos pacientes presenta discapacidad residual a los 3 meses</strong>. La palabra «leve» limita el optimismo pronóstico que suele transmitir al paciente y a la familia.</p>
   </div>
 
   <h3>mRS · escala de desenlace</h3>
@@ -1046,8 +1046,8 @@ footer a:hover { text-decoration: underline; }
       <li>Control de diabetes con HbA1c periódica.</li>
       <li><strong>Suspensión absoluta del tabaquismo.</strong></li>
       <li>Endarterectomía si estenosis carotídea sintomática &gt; 70 % (no invasiva) o &gt; 50 % (arteriografía).</li>
-      <li>Antiagregación dual (clopidogrel + aspirina × 90 días) en aterosclerosis intracraneana.</li>
-      <li><strong>Anticoagulación en FA no valvular</strong>: AVK, apixabán o dabigatrán.</li>
+      <li>Antiagregación dual (clopidogrel + aspirina) <strong>× 21 días</strong> tras un ACV menor o un AIT de alto riesgo, iniciada en las primeras 24 h (CHANCE, POINT, AHA 2021); <strong>× 90 días</strong> en la estenosis intracraneana grave (70–99 %).</li>
+      <li><strong>Anticoagulación en FA no valvular</strong>: se prefieren los anticoagulantes orales directos (apixabán, dabigatrán, rivaroxabán o edoxabán) sobre los antagonistas de la vitamina K.</li>
     </ul>
   </div>
 
@@ -1827,7 +1827,7 @@ document.getElementById('nihss').addEventListener('input', e => {
   const out = document.getElementById('nihss-resultado');
   if (isNaN(v) || v < 0 || v > 42) { out.className = 'resultado empty'; out.textContent = 'Ingrese el puntaje para ver la categoría y el desenlace probable.'; return; }
   let sem, etq, interp;
-  if (v <= 5)        { sem='verde';   etq='Leve'; interp='NIHSS 1–5: ACV leve. <strong>Atención:</strong> ≈ 25 % de estos pacientes presenta discapacidad residual a los 3 meses. La etiqueta «leve» no autoriza optimismo prematuro. Evaluar trombólisis si dentro de ventana y sin contraindicación.'; }
+  if (v <= 5)        { sem='verde';   etq='Leve'; interp='NIHSS 1–5: ACV leve (no hay un umbral único; los ensayos de antiagregación dual usan NIHSS ≤ 3). <strong>Atención:</strong> ≈ 25 % de estos pacientes presenta discapacidad residual a los 3 meses. La etiqueta «leve» no autoriza optimismo prematuro. Evaluar trombólisis si dentro de ventana y sin contraindicación.'; }
   else if (v <= 14)  { sem='amarillo';etq='Leve a moderada'; interp='NIHSS 5–14: severidad intermedia. NIHSS < 6 predice 80 % de egreso a domicilio; 6–13 predice egreso a rehabilitación hospitalaria. Trombólisis o trombectomía según ventana y criterios de imagen.'; }
   else if (v <= 24)  { sem='naranja'; etq='Severa'; interp='NIHSS 15–24: ACV severo. Alta probabilidad de discapacidad residual significativa. Considerar trombectomía mecánica si hay oclusión de gran vaso anterior dentro de ventana.'; }
   else               { sem='rojo';    etq='Muy severa'; interp='NIHSS > 25: muy severa. Alta probabilidad de muerte. Manejo en unidad de ACV; decisiones de soporte vital y de derivación a cuidados paliativos integrados según evolución.'; }
